@@ -32,7 +32,7 @@ export function About() {
             <h3 className="font-medium text-foreground text-sm mb-2">How I approach learning</h3>
             <p className="text-muted-foreground text-sm leading-relaxed">
               I learn best by building small systems that focus on one concept at a time. I document my thought process
-              and decisions, even when they turn out to be wrong—especially then. Mistakes are data.
+              and decisions, even when they turn out to be wrong-especially then.
             </p>
           </div>
 

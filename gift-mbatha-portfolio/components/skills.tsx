@@ -7,11 +7,11 @@ const skillCategories = [
   },
   {
     category: "Databases",
-    skills: ["PostgreSQL", "MySQL"],
+    skills: ["PostgreSQL", "MySQL", "Redis"],
   },
   {
     category: "Tools & Practices",
-    skills: ["Git", "Docker", "Testing (pytest, Jest)", "CI/CD basics"],
+    skills: ["Git", "Docker", "Testing (pytest, Jest)", "CI/CD basics", "Postman"],
   },
 ]
 

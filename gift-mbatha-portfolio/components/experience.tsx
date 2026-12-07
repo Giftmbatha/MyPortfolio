@@ -34,7 +34,7 @@ export function Experience() {
       <CardHeader>
         <CardTitle className="text-lg font-semibold text-foreground flex items-center gap-2">
           <span className="w-1.5 h-6 bg-forest-500 rounded-full" aria-hidden="true" />
-          Experience & Education
+          Education
         </CardTitle>
       </CardHeader>
       <CardContent>

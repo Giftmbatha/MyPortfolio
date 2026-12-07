@@ -1,9 +1,11 @@
 "use client"
 
+import Image from "next/image"
 import { useState } from "react"
 import { User, FolderGit2, Wrench, GraduationCap, Info, Mail, Menu, X } from "lucide-react"
 import { cn } from "@/lib/utils"
 import { ThemeToggle } from "./theme-toggle"
+import profilePic from "../public/Gift_Mbatha.webp"
 
 const navItems = [
   { id: "profile", label: "Profile", icon: User },
@@ -61,8 +63,15 @@ export function Sidebar() {
       >
         {/* Logo/Avatar area */}
         <div className="mb-8 w-full flex justify-center">
-          <div className="w-10 h-10 rounded-full bg-forest-500 flex items-center justify-center text-beige-50 font-semibold text-lg">
-            GM
+          <div className="w-10 h-10 rounded-full  flex items-center justify-center text-beige-50 font-semibold text-lg">
+            <Image
+              src={profilePic}
+              alt="GM"
+              width={128}
+              height={128}
+              className="w-10 h-10 rounded-full object-cover"
+              priority
+            />
           </div>
         </div>
 
