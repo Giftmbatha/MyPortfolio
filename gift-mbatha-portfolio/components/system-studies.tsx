@@ -1,32 +1,41 @@
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { link } from "fs"
-import { ArrowUpRight, Database, Server, GitBranch } from "lucide-react"
+import { ArrowUpRight, Database, Server, GitBranch, Leaf, LeafyGreen, Ham, PersonStanding, Phone, PhoneIcon, Smartphone, Workflow, Book } from "lucide-react"
 
 const projects = [
-  {
+    {
     id: 1,
+    name: "Food Rescue Mobile App",
+    purpose: "A digital platform designed to connect food donors with non-governmental organisations (NGOs) and facilitate the redistribution of surplus food to communities that need it.",
+    learning: "How SpringBoot works and asynchronous programming through Message Queues",
+    icon: Smartphone,
+    tags: ["Java", "SpringBoot", "PostgreSQL", "REST APIs", "Flutter", "Message Queues", "Redis"],
+    link: "https://github.com/Giftmbatha/food-rescue-mobile",
+  },
+  {
+    id: 2,
     name: "JobWise AI",
     purpose: "An AI-driven platform for intelligent job matching for job seekers and candidate recommendation for employers or recruiters.",
     learning: "Understanding AI integration, asynchronous programming, and building RESTful APIs",
-    icon: Server,
+    icon: Workflow,
     tags: ["Python", "FastAPI", "SQLite", "REST APIs", "AI Integration"],
     link: "https://github.com/Giftmbatha/JobWiseAI",
   },
   {
-    id: 2,
+    id: 3,
     name: "Food Rescue",
     purpose: "A food donation coordination platform linking supermarkets, restaurants, and NGOs to distribute excess food",
     learning: "API Design, REST APIs, and API Planning",
-    icon: GitBranch,
+    icon: Ham,
     tags: ["Python", "SQLite", "FastAPI", "APIs", "Endpoint Design"],
     link: "https://github.com/Giftmbatha/food-rescue",
   },
   {
-    id: 3,
+    id: 4,
     name: "Library",
     purpose: "A platform to manage book inventories and track loans.",
     learning: "Data Management and Relational Databases",
-    icon: Database,
+    icon: Book,
     tags: ["Node.js", "Express", "MySQL"],
     link: "https://github.com/Giftmbatha/library",
   },

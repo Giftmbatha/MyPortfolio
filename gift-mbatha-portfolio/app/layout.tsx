@@ -9,7 +9,7 @@ const _geistMono = Geist_Mono({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
   title: "Gift Mbatha | Backend Developer",
-  description: "Graduate Backend-Focused Developer. I care about clarity, data flow, and predictable systems.",
+  description: "Backend Developer. I care about clarity, data flow, and predictable systems.",
   generator: "v0.app",
   icons: {
     icon: [
